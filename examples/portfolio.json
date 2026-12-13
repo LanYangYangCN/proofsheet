@@ -104,6 +104,23 @@
       ]
     },
     {
+      "name": "cursorproof",
+      "gates": [
+        {
+          "kind": "tap",
+          "cmd": "npm test"
+        },
+        {
+          "kind": "exit",
+          "cmd": "npm run check:readme"
+        },
+        {
+          "kind": "exports",
+          "module": "src/index.mjs"
+        }
+      ]
+    },
+    {
       "name": "deadlineproof",
       "gates": [
         {
@@ -325,6 +342,23 @@
       ]
     },
     {
+      "name": "rollupproof",
+      "gates": [
+        {
+          "kind": "tap",
+          "cmd": "npm test"
+        },
+        {
+          "kind": "exit",
+          "cmd": "npm run check:readme"
+        },
+        {
+          "kind": "exports",
+          "module": "src/index.mjs"
+        }
+      ]
+    },
+    {
       "name": "seqproof",
       "gates": [
         {
@@ -343,6 +377,40 @@
     },
     {
       "name": "shardproof",
+      "gates": [
+        {
+          "kind": "tap",
+          "cmd": "npm test"
+        },
+        {
+          "kind": "exit",
+          "cmd": "npm run check:readme"
+        },
+        {
+          "kind": "exports",
+          "module": "src/index.mjs"
+        }
+      ]
+    },
+    {
+      "name": "sortproof",
+      "gates": [
+        {
+          "kind": "tap",
+          "cmd": "npm test"
+        },
+        {
+          "kind": "exit",
+          "cmd": "npm run check:readme"
+        },
+        {
+          "kind": "exports",
+          "module": "src/index.mjs"
+        }
+      ]
+    },
+    {
+      "name": "targetingproof",
       "gates": [
         {
           "kind": "tap",
