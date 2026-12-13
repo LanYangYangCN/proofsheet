@@ -155,6 +155,23 @@
       ]
     },
     {
+      "name": "isoproof",
+      "gates": [
+        {
+          "kind": "tap",
+          "cmd": "npm test"
+        },
+        {
+          "kind": "exit",
+          "cmd": "npm run check:readme"
+        },
+        {
+          "kind": "exports",
+          "module": "src/index.mjs"
+        }
+      ]
+    },
+    {
       "name": "labelbudget",
       "gates": [
         {
@@ -275,6 +292,23 @@
     },
     {
       "name": "quotasched",
+      "gates": [
+        {
+          "kind": "tap",
+          "cmd": "npm test"
+        },
+        {
+          "kind": "exit",
+          "cmd": "npm run check:readme"
+        },
+        {
+          "kind": "exports",
+          "module": "src/index.mjs"
+        }
+      ]
+    },
+    {
+      "name": "reloadproof",
       "gates": [
         {
           "kind": "tap",
