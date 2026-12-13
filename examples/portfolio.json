@@ -1,6 +1,23 @@
 {
-  "root": "..",
+  "root": "../..",
   "repos": [
+    {
+      "name": "cacheproof",
+      "gates": [
+        {
+          "kind": "tap",
+          "cmd": "npm test"
+        },
+        {
+          "kind": "exit",
+          "cmd": "npm run check:readme"
+        },
+        {
+          "kind": "exports",
+          "module": "src/index.mjs"
+        }
+      ]
+    },
     {
       "name": "callguard",
       "gates": [

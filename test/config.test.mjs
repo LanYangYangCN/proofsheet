@@ -2,10 +2,12 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { writeFileSync, mkdtempSync } from 'node:fs';
 import { tmpdir } from 'node:os';
-import { join, resolve } from 'node:path';
+import { join, resolve, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { validateConfig, loadConfig } from '../src/config.mjs';
 
 const BASE = resolve('/tmp/base');
+const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 
 function ok() {
   return {
@@ -187,4 +189,23 @@ test('loadConfig：root 相对配置文件所在目录解析', () => {
   const { config } = loadConfig(file);
   assert.equal(config.root, resolve(dir, '..'));
   assert.equal(config.repos[0].path, resolve(dir, '..', 'r1'));
+});
+
+// 这条守的是「配置文件被移动」这个动作：`root` 是相对**配置文件所在目录**解析的，
+// 把 portfolio.json 从仓库根挪进 examples/ 之后，`..` 就从「工作区根」变成了
+// 「proofsheet 自己」—— 于是 22 个仓全部 PF070「目录或 package.json 缺失」。
+// 靠的是结构不变量而不是「兄弟仓都存在」：portfolio 的 root 按定义就是本仓的父目录，
+// 所以在任何机器上都成立（克隆者没有那 22 个兄弟仓也不会假红）。
+test('examples/portfolio.json 的 root 必须指向本仓的父目录（配置被移动后仍成立）', () => {
+  const { config, errors } = loadConfig(join(ROOT, 'examples', 'portfolio.json'));
+  assert.deepEqual(errors, []);
+  assert.equal(config.root, dirname(ROOT), 'root 必须解析到 proofsheet 的父目录');
+  for (const repo of config.repos) {
+    assert.equal(dirname(repo.path), config.root, `${repo.name} 必须是本仓的兄弟目录`);
+  }
+  assert.equal(
+    config.repos.some((r) => r.name === 'proofsheet'),
+    false,
+    '不要把 proofsheet 自己写进 portfolio（会自己扫自己）',
+  );
 });

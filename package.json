@@ -1,6 +1,6 @@
 {
   "name": "proofsheet-cli",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "多仓证据表：配置里不允许出现数字，表里每个数字都来自一次真实执行",
   "type": "module",
   "bin": {

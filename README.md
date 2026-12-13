@@ -325,7 +325,7 @@ src/util.mjs            canonicalJson / sha256
 CI 里最简用法：
 
 ```yaml
-- run: node bin/proofsheet.mjs scan --config proofsheet.json --out sheet.json --md PROOFSHEET.md
+- run: node bin/proofsheet.mjs scan --config examples/portfolio.json --out sheet.json --md PROOFSHEET.md
 - run: node bin/proofsheet.mjs chain --sheet sheet.json
 ```
 
@@ -341,9 +341,12 @@ CI 里最简用法：
 | `npm run mutate` | 变异测试（每个变异都要被测试抓住） |
 | `npm run demo` | 端到端演示，自带断言 |
 
-用例：**171**
- 是生成「21 个仓 / 2871 个用例 / 990 个导出」那张表的真实配置。
-注意它写的是 `"root": ".."` —— 它假设这些仓是兄弟目录。换个布局要改这一行。
+用例：**172**
+ 是生成「22 个仓 / 3012 个用例 / 1038 个导出」那张表的真实配置。
+注意它写的是 `"root": "../.."` —— `root` 是相对**配置文件所在目录**解析的，
+这个文件在 `examples/` 下，所以两级 `..` 才回到工作区根。它假设这些仓是兄弟目录。
+（它原来在仓库根、写的是 `..`；挪进 `examples/` 之后没改，22 个仓全部 PF070。
+现在 `test/config.test.mjs` 有一条守着「`root` 必须解析到本仓父目录」，挪文件会立刻红。）
 
 
 当前公开导出 **46** 个（由 `src/index.mjs` 数出，`npm run sync` 会核对这个数字）。

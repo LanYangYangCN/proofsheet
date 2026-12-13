@@ -34,7 +34,7 @@
 ## 2. 数据流
 
 ```
-proofsheet.json ──┐
+examples/portfolio.json ──┐
                   ├─→ config.mjs  校验（PF040 硬拒绝）
                   ↓
             repos[] + gates[]
