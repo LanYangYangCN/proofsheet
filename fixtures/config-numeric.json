@@ -1,0 +1,9 @@
+{
+  "root": ".",
+  "repos": [
+    {
+      "name": "good",
+      "gates": [{ "kind": "tap", "cmd": "npm test", "expect": 3 }]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "fixture-partial",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node quiet.mjs"
+  }
+}

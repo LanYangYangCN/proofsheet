@@ -1,0 +1,35 @@
+{
+  "root": ".",
+  "repos": [
+    {
+      "name": "good",
+      "gates": [
+        { "kind": "tap", "cmd": "npm test" },
+        { "kind": "ratio", "cmd": "npm run sync" },
+        { "kind": "exit", "cmd": "npm run check:readme" },
+        { "kind": "exports", "module": "src/index.mjs" }
+      ]
+    },
+    {
+      "name": "bad",
+      "gates": [
+        { "kind": "tap", "cmd": "npm test" },
+        { "kind": "ratio", "cmd": "npm run sync" },
+        { "kind": "exit", "cmd": "npm run check:readme" },
+        { "kind": "exports", "module": "src/index.mjs" }
+      ]
+    },
+    {
+      "name": "partial",
+      "gates": [
+        { "kind": "tap", "cmd": "npm test" },
+        { "kind": "ratio", "cmd": "npm run sync" },
+        { "kind": "exports", "module": "src/index.mjs" }
+      ]
+    },
+    {
+      "name": "missing",
+      "gates": [{ "kind": "tap", "cmd": "npm test" }]
+    }
+  ]
+}

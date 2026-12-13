@@ -1,0 +1,362 @@
+{
+  "root": "..",
+  "repos": [
+    {
+      "name": "callguard",
+      "gates": [
+        {
+          "kind": "tap",
+          "cmd": "npm test"
+        },
+        {
+          "kind": "exit",
+          "cmd": "npm run check:readme"
+        },
+        {
+          "kind": "exports",
+          "module": "src/index.mjs"
+        }
+      ]
+    },
+    {
+      "name": "constraintproof",
+      "gates": [
+        {
+          "kind": "tap",
+          "cmd": "npm test"
+        },
+        {
+          "kind": "exit",
+          "cmd": "npm run check:readme"
+        },
+        {
+          "kind": "exports",
+          "module": "src/index.mjs"
+        }
+      ]
+    },
+    {
+      "name": "ctxguard",
+      "gates": [
+        {
+          "kind": "tap",
+          "cmd": "npm test"
+        },
+        {
+          "kind": "exit",
+          "cmd": "npm run check:readme"
+        },
+        {
+          "kind": "exports",
+          "module": "src/index.mjs"
+        }
+      ]
+    },
+    {
+      "name": "ctxproof",
+      "gates": [
+        {
+          "kind": "tap",
+          "cmd": "npm test"
+        },
+        {
+          "kind": "exit",
+          "cmd": "npm run check:readme"
+        },
+        {
+          "kind": "exports",
+          "module": "src/index.mjs"
+        }
+      ]
+    },
+    {
+      "name": "ctxretain",
+      "gates": [
+        {
+          "kind": "tap",
+          "cmd": "npm test"
+        },
+        {
+          "kind": "exit",
+          "cmd": "npm run check:readme"
+        },
+        {
+          "kind": "exports",
+          "module": "src/index.mjs"
+        }
+      ]
+    },
+    {
+      "name": "deadlineproof",
+      "gates": [
+        {
+          "kind": "tap",
+          "cmd": "npm test"
+        },
+        {
+          "kind": "exit",
+          "cmd": "npm run check:readme"
+        },
+        {
+          "kind": "exports",
+          "module": "src/index.mjs"
+        }
+      ]
+    },
+    {
+      "name": "envelope",
+      "gates": [
+        {
+          "kind": "tap",
+          "cmd": "npm test"
+        },
+        {
+          "kind": "exit",
+          "cmd": "npm run check:readme"
+        },
+        {
+          "kind": "exports",
+          "module": "src/index.mjs"
+        }
+      ]
+    },
+    {
+      "name": "labelbudget",
+      "gates": [
+        {
+          "kind": "tap",
+          "cmd": "npm test"
+        },
+        {
+          "kind": "exit",
+          "cmd": "npm run check:readme"
+        },
+        {
+          "kind": "exports",
+          "module": "src/index.mjs"
+        }
+      ]
+    },
+    {
+      "name": "mcpimpact",
+      "gates": [
+        {
+          "kind": "tap",
+          "cmd": "npm test"
+        },
+        {
+          "kind": "exit",
+          "cmd": "npm run check:readme"
+        },
+        {
+          "kind": "exports",
+          "module": "src/index.mjs"
+        }
+      ]
+    },
+    {
+      "name": "mixshift",
+      "gates": [
+        {
+          "kind": "tap",
+          "cmd": "npm test"
+        },
+        {
+          "kind": "exit",
+          "cmd": "npm run check:readme"
+        },
+        {
+          "kind": "exports",
+          "module": "src/index.mjs"
+        }
+      ]
+    },
+    {
+      "name": "originproof",
+      "gates": [
+        {
+          "kind": "tap",
+          "cmd": "npm test"
+        },
+        {
+          "kind": "exit",
+          "cmd": "npm run check:readme"
+        },
+        {
+          "kind": "exports",
+          "module": "src/index.mjs"
+        }
+      ]
+    },
+    {
+      "name": "pageproof",
+      "gates": [
+        {
+          "kind": "tap",
+          "cmd": "npm test"
+        },
+        {
+          "kind": "exit",
+          "cmd": "npm run check:readme"
+        },
+        {
+          "kind": "exports",
+          "module": "src/index.mjs"
+        }
+      ]
+    },
+    {
+      "name": "promptregress",
+      "gates": [
+        {
+          "kind": "tap",
+          "cmd": "npm test"
+        },
+        {
+          "kind": "exit",
+          "cmd": "npm run check:readme"
+        },
+        {
+          "kind": "exports",
+          "module": "src/index.mjs"
+        }
+      ]
+    },
+    {
+      "name": "quorum",
+      "gates": [
+        {
+          "kind": "tap",
+          "cmd": "npm test"
+        },
+        {
+          "kind": "exit",
+          "cmd": "npm run check:readme"
+        },
+        {
+          "kind": "exports",
+          "module": "src/index.mjs"
+        }
+      ]
+    },
+    {
+      "name": "quotasched",
+      "gates": [
+        {
+          "kind": "tap",
+          "cmd": "npm test"
+        },
+        {
+          "kind": "exit",
+          "cmd": "npm run check:readme"
+        },
+        {
+          "kind": "exports",
+          "module": "src/index.mjs"
+        }
+      ]
+    },
+    {
+      "name": "replayguard",
+      "gates": [
+        {
+          "kind": "tap",
+          "cmd": "npm test"
+        },
+        {
+          "kind": "exit",
+          "cmd": "npm run check:readme"
+        },
+        {
+          "kind": "exports",
+          "module": "src/index.mjs"
+        }
+      ]
+    },
+    {
+      "name": "reproguard",
+      "gates": [
+        {
+          "kind": "tap",
+          "cmd": "npm test"
+        },
+        {
+          "kind": "exit",
+          "cmd": "npm run check:readme"
+        },
+        {
+          "kind": "exports",
+          "module": "src/index.mjs"
+        }
+      ]
+    },
+    {
+      "name": "rollbackproof",
+      "gates": [
+        {
+          "kind": "tap",
+          "cmd": "npm test"
+        },
+        {
+          "kind": "exit",
+          "cmd": "npm run check:readme"
+        },
+        {
+          "kind": "exports",
+          "module": "src/index.mjs"
+        }
+      ]
+    },
+    {
+      "name": "seqproof",
+      "gates": [
+        {
+          "kind": "tap",
+          "cmd": "npm test"
+        },
+        {
+          "kind": "exit",
+          "cmd": "npm run check:readme"
+        },
+        {
+          "kind": "exports",
+          "module": "src/index.mjs"
+        }
+      ]
+    },
+    {
+      "name": "shardproof",
+      "gates": [
+        {
+          "kind": "tap",
+          "cmd": "npm test"
+        },
+        {
+          "kind": "exit",
+          "cmd": "npm run check:readme"
+        },
+        {
+          "kind": "exports",
+          "module": "src/index.mjs"
+        }
+      ]
+    },
+    {
+      "name": "vacuous",
+      "gates": [
+        {
+          "kind": "tap",
+          "cmd": "npm test"
+        },
+        {
+          "kind": "exit",
+          "cmd": "npm run check:readme"
+        },
+        {
+          "kind": "exports",
+          "module": "src/index.mjs"
+        }
+      ]
+    }
+  ]
+}

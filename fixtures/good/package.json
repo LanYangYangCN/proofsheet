@@ -1,0 +1,10 @@
+{
+  "name": "fixture-good",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test case.mjs",
+    "sync": "node sync.mjs",
+    "check:readme": "node ok.mjs"
+  }
+}

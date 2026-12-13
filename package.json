@@ -1,0 +1,37 @@
+{
+  "name": "proofsheet-cli",
+  "version": "0.1.0",
+  "description": "多仓证据表：配置里不允许出现数字，表里每个数字都来自一次真实执行",
+  "type": "module",
+  "bin": {
+    "proofsheet": "bin/proofsheet.mjs"
+  },
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "ARCHITECTURE.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node --test",
+    "sync": "node scripts/check-rules-sync.mjs",
+    "check:readme": "node scripts/check-readme-commands.mjs",
+    "mutate": "node scripts/mutate.mjs",
+    "demo": "node examples/demo.mjs"
+  },
+  "keywords": [
+    "evidence",
+    "test-count",
+    "ci",
+    "verification",
+    "portfolio"
+  ],
+  "license": "MIT"
+}

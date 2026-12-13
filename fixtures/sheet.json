@@ -1,0 +1,248 @@
+{
+  "tool": "proofsheet",
+  "sheetVersion": 1,
+  "meta": {
+    "node": "v22.23.4",
+    "platform": "darwin",
+    "tool": "proofsheet",
+    "filtered": false
+  },
+  "root": "/Users/f/Documents/fire/GitHub/proofsheet/fixtures",
+  "repos": [
+    {
+      "name": "bad",
+      "path": "bad",
+      "verdict": "failing",
+      "gates": [
+        {
+          "kind": "tap",
+          "cmd": "npm test",
+          "verdict": "failed",
+          "rule": "PF011",
+          "reason": "1 个用例失败（共 2）",
+          "value": {
+            "tests": 2,
+            "pass": 1,
+            "fail": 1,
+            "skipped": 0,
+            "cancelled": 0,
+            "todo": 0
+          },
+          "evidence": "# tests 2 | # pass 1 | # fail 1 | # cancelled 0 | # skipped 0 | # todo 0",
+          "code": 1
+        },
+        {
+          "kind": "ratio",
+          "cmd": "npm run sync",
+          "verdict": "failed",
+          "rule": "PF021",
+          "reason": "5/6 项一致，未全部通过",
+          "value": {
+            "numerator": 5,
+            "denominator": 6
+          },
+          "evidence": "sync: 5/6 项一致",
+          "code": 0
+        },
+        {
+          "kind": "exit",
+          "cmd": "npm run check:readme",
+          "verdict": "failed",
+          "rule": "PF023",
+          "reason": "退出码 1",
+          "value": {
+            "code": 1
+          },
+          "evidence": "exit code 1",
+          "code": 1
+        },
+        {
+          "kind": "exports",
+          "module": "src/index.mjs",
+          "verdict": "verified",
+          "rule": null,
+          "reason": "1 个导出",
+          "value": {
+            "count": 1,
+            "keysHash": "f905b19542ed08c9a9c26543cca32e5711d207dcffb81b4cdb44ce0b989431c9",
+            "sample": [
+              "only"
+            ]
+          },
+          "evidence": "1 个导出（前 3 个：only）"
+        }
+      ]
+    },
+    {
+      "name": "good",
+      "path": "good",
+      "verdict": "proven",
+      "gates": [
+        {
+          "kind": "tap",
+          "cmd": "npm test",
+          "verdict": "verified",
+          "rule": null,
+          "reason": "3 个用例全部通过",
+          "value": {
+            "tests": 3,
+            "pass": 3,
+            "fail": 0,
+            "skipped": 0,
+            "cancelled": 0,
+            "todo": 0
+          },
+          "evidence": "# tests 3 | # pass 3 | # fail 0 | # cancelled 0 | # skipped 0 | # todo 0",
+          "code": 0
+        },
+        {
+          "kind": "ratio",
+          "cmd": "npm run sync",
+          "verdict": "verified",
+          "rule": null,
+          "reason": "6/6 项一致",
+          "value": {
+            "numerator": 6,
+            "denominator": 6
+          },
+          "evidence": "sync: 6/6 项一致",
+          "code": 0
+        },
+        {
+          "kind": "exit",
+          "cmd": "npm run check:readme",
+          "verdict": "verified",
+          "rule": null,
+          "reason": "退出码 0",
+          "value": {
+            "code": 0
+          },
+          "evidence": "exit code 0",
+          "code": 0
+        },
+        {
+          "kind": "exports",
+          "module": "src/index.mjs",
+          "verdict": "verified",
+          "rule": null,
+          "reason": "3 个导出",
+          "value": {
+            "count": 3,
+            "keysHash": "f3220283d05d1ff2ae350cfe9e0e367cb5aef46e10efb203c8a53c678e2218c8",
+            "sample": [
+              "alpha",
+              "beta",
+              "gamma"
+            ]
+          },
+          "evidence": "3 个导出（前 3 个：alpha, beta, gamma）"
+        }
+      ]
+    },
+    {
+      "name": "missing",
+      "path": "missing",
+      "verdict": "partial",
+      "gates": [
+        {
+          "kind": "tap",
+          "cmd": "npm test",
+          "verdict": "error",
+          "rule": "PF070",
+          "reason": "仓库目录或 package.json 缺失",
+          "value": null,
+          "evidence": ""
+        }
+      ]
+    },
+    {
+      "name": "partial",
+      "path": "partial",
+      "verdict": "partial",
+      "gates": [
+        {
+          "kind": "tap",
+          "cmd": "npm test",
+          "verdict": "unparsed",
+          "rule": "PF010",
+          "reason": "输出里没有可采信的计数",
+          "value": null,
+          "evidence": "",
+          "code": 0
+        },
+        {
+          "kind": "ratio",
+          "cmd": "npm run sync",
+          "verdict": "absent",
+          "rule": "PF001",
+          "reason": "package.json 里没有 script `sync`",
+          "value": null,
+          "evidence": ""
+        },
+        {
+          "kind": "exports",
+          "module": "src/index.mjs",
+          "verdict": "verified",
+          "rule": null,
+          "reason": "1 个导出",
+          "value": {
+            "count": 1,
+            "keysHash": "f905b19542ed08c9a9c26543cca32e5711d207dcffb81b4cdb44ce0b989431c9",
+            "sample": [
+              "only"
+            ]
+          },
+          "evidence": "1 个导出（前 3 个：only）"
+        }
+      ]
+    }
+  ],
+  "chain": {
+    "head": "1b81d0e87398f337931413b795a55c3c6cd4f5cf07d9afcacec4ca7757082479",
+    "entries": [
+      {
+        "name": "bad",
+        "hash": "ba03fb3917e121dc37788c5bcca9653e182d4f278344ffb0e979cb0338fdea2b"
+      },
+      {
+        "name": "good",
+        "hash": "7ca399ab2a32a45924bafe6e5212817a003d5e406346aa0d6ae5498fb08a92c0"
+      },
+      {
+        "name": "missing",
+        "hash": "e2c13f4d3d548d8de74e62a9c80950052a5fc3e4b6e3d8bc1e51a952bafd196c"
+      },
+      {
+        "name": "partial",
+        "hash": "1b81d0e87398f337931413b795a55c3c6cd4f5cf07d9afcacec4ca7757082479"
+      }
+    ]
+  },
+  "totals": {
+    "repos": 4,
+    "repoVerdicts": {
+      "proven": 1,
+      "failing": 1,
+      "partial": 2,
+      "empty": 0
+    },
+    "gates": {
+      "total": 12,
+      "verified": 6,
+      "failed": 3,
+      "unparsed": 1,
+      "absent": 1,
+      "error": 1,
+      "skipped": 0
+    },
+    "tests": {
+      "sum": 3,
+      "gates": 1,
+      "repos": 1
+    },
+    "exports": {
+      "sum": 5,
+      "gates": 3
+    }
+  }
+}
